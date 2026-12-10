@@ -26,11 +26,17 @@ Col·lecció d'eines web interactives, jocs i qüestionaris per al treball del C
 
 * **🏔️ [Paisatges i Societat](https://cromer23cat.github.io/mediCS/Paisatgesisocietat/)** — Exploració del relleu, els climes, la població i la transformació humana del territori.
 
-## 🔗 Altres àrees educatives
+## 🔗 Altres espais educatius
 
-* **📐 [Matemàtiques](https://cromer23cat.github.io/matematiques/)** — Càlcul mental, taules, lògica i geometria.
+* **🧭 [Eines Educatives](https://cromer23cat.github.io/eineseducatives/)** — Guia per anar a totes.
 
-* **📚 [Llengua Castellana](https://cromer23cat.github.io/castellano/)** — Ortografia, gramàtica i activitats per temes.
+* **📐 [Matemàtiques](https://cromer23cat.github.io/matematiques/)** — Apps i jocs de matemàtiques.
+
+* **📚 [Llengua Castellana](https://cromer23cat.github.io/castellano/)** — Apps i jocs de llengua castellana.
+
+* **✨ [Eines Interessants](https://cromer23cat.github.io/einesinteressants/)** — Eines interessants per l'aula.
+
+* **🍎 [Eines per a Docents](https://cromer23cat.github.io/einesdocents/)** — Plataformes i recursos oberts per a docents.
 
 ## 🛠️ Tecnologies utilitzades
 
